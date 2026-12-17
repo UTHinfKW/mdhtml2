@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="100%" height="100%">
+  <defs>
+    
+    <radialGradient id="bulbGlow" cx="45%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF0" />
+      <stop offset="45%" stop-color="#FFE29A" />
+      <stop offset="100%" stop-color="#F6B25E" />
+    </radialGradient>
+    
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58B3FF" />
+      <stop offset="100%" stop-color="#1D75C9" />
+    </linearGradient>
+    
+    <linearGradient id="capTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4B5661" />
+      <stop offset="100%" stop-color="#2D353C" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(-180, -250)">
+    
+    <path d="M 210 315 L 255 315 L 255 685 L 440 685 C 470 685 480 715 500 715 C 520 715 530 685 560 685 L 745 685 L 745 315 L 790 315 C 802 315 810 323 810 335 L 810 695 C 810 707 802 715 790 715 L 555 715 C 540 715 525 745 500 745 C 475 745 460 715 445 715 L 210 715 C 198 715 190 707 190 695 L 190 335 C 190 323 198 315 210 315 Z" fill="#1F5C99" stroke="#081E38" stroke-width="10" stroke-linejoin="round" />
+
+    
+    <path d="M 225 320 L 270 280 L 270 645 L 225 680 Z" fill="#E3EAF2" stroke="#081E38" stroke-width="8" stroke-linejoin="round" />
+    <path d="M 775 320 L 730 280 L 730 645 L 775 680 Z" fill="#E3EAF2" stroke="#081E38" stroke-width="8" stroke-linejoin="round" />
+
+    
+    <g stroke="#081E38" stroke-width="4" stroke-linecap="round">
+      <line x1="238" y1="312" x2="238" y2="668" />
+      <line x1="252" y1="300" x2="252" y2="656" />
+      <line x1="762" y1="312" x2="762" y2="668" />
+      <line x1="748" y1="300" x2="748" y2="656" />
+    </g>
+
+    
+    <path d="M 225 680 C 310 620 430 620 500 695 C 570 620 690 620 775 680 L 775 695 L 550 695 C 530 695 515 725 500 725 C 485 725 470 695 450 695 L 225 695 Z" fill="#C9D6E3" stroke="#081E38" stroke-width="8" stroke-linejoin="round" />
+
+    
+    
+    <path d="M 270 280 C 350 260 440 265 500 325 L 500 695 C 430 620 350 625 270 645 Z" fill="#FFFFFF" stroke="#081E38" stroke-width="9" stroke-linejoin="round" />
+    
+    <path d="M 730 280 C 650 260 560 265 500 325 L 500 695 C 570 620 650 625 730 645 Z" fill="#FFFFFF" stroke="#081E38" stroke-width="9" stroke-linejoin="round" />
+
+    
+    <path d="M 480 315 L 520 315 L 520 685 L 500 705 L 480 685 Z" fill="#A9C4DF" />
+    <line x1="500" y1="325" x2="500" y2="705" stroke="#081E38" stroke-width="8" stroke-linecap="round" />
+
+    
+    <g fill="none" stroke="#081E38" stroke-width="5" stroke-linecap="round">
+      <path d="M 250 668 C 330 638 415 640 480 688" />
+      <path d="M 275 680 C 345 655 415 655 470 693" />
+      <path d="M 750 668 C 670 638 585 640 520 688" />
+      <path d="M 725 680 C 655 655 585 655 530 693" />
+    </g>
+
+    
+    <g fill="none" stroke="#081E38" stroke-width="7" stroke-linecap="round">
+      <path d="M 305 318 C 350 308 405 315 450 338" />
+      <path d="M 305 338 C 340 330 375 334 405 346" />
+      <path d="M 305 568 C 355 548 415 548 465 568" />
+      <path d="M 305 588 C 355 570 415 570 465 588" />
+      <path d="M 305 608 C 350 592 405 592 450 608" />
+    </g>
+
+    
+    <g fill="none" stroke="#081E38" stroke-width="7" stroke-linecap="round">
+      <path d="M 545 338 C 590 315 645 308 690 318" />
+      <path d="M 655 340 C 670 341 680 342 690 345" />
+    </g>
+
+    
+    
+    <path d="M 412 435 L 412 500 C 412 530 578 530 578 500 L 578 435 Z" fill="#323B43" stroke="#081E38" stroke-width="9" stroke-linejoin="round" />
+    
+    <path d="M 412 440 C 455 460 535 460 578 440 L 578 475 C 535 495 455 495 412 475 Z" fill="#232930" />
+    
+    <path d="M 320 400 L 495 345 L 670 400 L 495 455 Z" fill="url(#capTop)" stroke="#081E38" stroke-width="9" stroke-linejoin="round" />
+    
+    <ellipse cx="495" cy="400" rx="16" ry="9" fill="#232930" stroke="#081E38" stroke-width="6" />
+
+    
+    <path d="M 488 400 L 395 412 C 383 414 378 422 378 435 L 378 470" fill="none" stroke="#081E38" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 488 400 L 395 412 C 383 414 378 422 378 435 L 378 470" fill="none" stroke="#F8BA43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <circle cx="378" cy="472" r="11" fill="#F8BA43" stroke="#081E38" stroke-width="6" />
+    
+    <path d="M 370 482 L 360 532 C 360 542 396 542 396 532 L 386 482 Z" fill="#F8BA43" stroke="#081E38" stroke-width="6" stroke-linejoin="round" />
+    <line x1="378" y1="485" x2="378" y2="530" stroke="#C98A1B" stroke-width="3" stroke-linecap="round" />
+
+    
+    
+    <path d="M 625 322 C 585 322 558 355 558 395 C 558 420 572 440 584 452 C 592 460 595 470 595 480 L 655 480 C 655 470 658 460 666 452 C 678 440 692 420 692 395 C 692 355 665 322 625 322 Z" fill="#FFFFFF" />
+    
+    <path d="M 625 335 C 592 335 572 362 572 395 C 572 415 584 432 594 442 C 600 448 602 456 602 462 L 648 462 C 648 456 650 448 656 442 C 666 432 678 415 678 395 C 678 362 658 335 625 335 Z" fill="url(#bulbGlow)" stroke="#081E38" stroke-width="9" stroke-linejoin="round" />
+    
+    <path d="M 618 462 L 618 412 C 618 400 600 398 600 412 C 600 422 618 425 625 415 C 632 425 650 422 650 412 C 650 398 632 400 632 412 L 632 462" fill="none" stroke="#6B5138" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <rect x="602" y="462" width="46" height="12" rx="5" fill="#9BB3C7" stroke="#081E38" stroke-width="6" />
+    <rect x="606" y="474" width="38" height="12" rx="5" fill="#829DB3" stroke="#081E38" stroke-width="6" />
+    <path d="M 615 486 L 635 486 C 635 496 615 496 615 486 Z" fill="#5A7388" stroke="#081E38" stroke-width="6" />
+    
+    <path d="M 592 370 C 596 355 606 348 618 346" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.8" />
+
+    
+    <path d="M 625 530 L 639 561 L 672 565 L 647 588 L 654 621 L 625 604 L 596 621 L 603 588 L 578 565 L 611 561 Z" fill="url(#starGrad)" stroke="#081E38" stroke-width="9" stroke-linejoin="round" />
+  </g>
+</svg>
