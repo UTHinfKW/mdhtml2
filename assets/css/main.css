@@ -1,0 +1,38 @@
+body {
+	background-color: var(--bg-color);
+	color: var(--text-color);
+}
+
+a {
+	color: var(--link-color);
+}
+
+a:hover {
+	color: var(--link-hover-color);
+}
+
+button {
+	background-color: var(--surface-color);
+	color: var(--text-color);
+	border: 1px solid var(--border-color);
+}
+
+button:hover {
+	background-color: var(--hover-color);
+}
+
+pre,
+code {
+	background-color: var(--code-bg);
+	color: var(--code-color);
+}
+
+blockquote {
+	background-color: var(--blockquote-bg);
+	border-left: 4px solid var(--blockquote-border);
+}
+
+::selection {
+	background-color: var(--selection-bg);
+	color: var(--selection-color);
+}

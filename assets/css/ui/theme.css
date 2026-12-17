@@ -1,0 +1,27 @@
+#theme-panel {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+#theme-panel[hidden] {
+	display: none;
+}
+
+#theme-panel button {
+	padding: 10px;
+
+	border: 1px solid var(--border-color);
+	border-radius: 6px;
+
+	background: transparent;
+	color: var(--text-color);
+
+	text-align: left;
+	cursor: pointer;
+}
+
+#theme-panel button:hover,
+#theme-panel button[aria-pressed="true"] {
+	background: var(--hover-color);
+}

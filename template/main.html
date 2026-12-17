@@ -1,25 +1,41 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>$title$</title>
 
-    <link rel="icon" type="image/svg+xml" href="assets/icon/favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="../assets/icon/favicon.svg">
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="stylesheet" href="assets/css/default.css">
+    <!-- Main styles -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/default.css">
+
+    <!-- UI styles -->
+    <link rel="stylesheet" href="../assets/css/ui/sidebar.css">
+    <link rel="stylesheet" href="../assets/css/ui/theme.css">
+    <link rel="stylesheet" href="../assets/css/ui/toc.css">
+
+    <!-- Selected theme -->
+    <link id="theme-stylesheet" rel="stylesheet" href="../assets/css/auto.css">
 
     <!-- JavaScript -->
-    <script src="assets/js/main.js" defer></script>
+    <script type="module" src="../assets/js/main.js"></script>
 </head>
+
 <body>
 
     <main>
         $body$
     </main>
 
+    <!-- Additional HTML components -->
+    $for(include-after)$
+    $include-after$
+    $endfor$
+
 </body>
+
 </html>

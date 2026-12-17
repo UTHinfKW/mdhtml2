@@ -1,0 +1,30 @@
+:root {
+	color-scheme: dark;
+
+	--bg-color: #181818;
+	--surface-color: #242424;
+	--surface-secondary: #303030;
+
+	--text-color: #eeeeee;
+	--text-secondary: #aaaaaa;
+
+	--border-color: #3d3d3d;
+	--hover-color: #383838;
+
+	--accent-color: #60a5fa;
+	--accent-hover: #93c5fd;
+
+	--link-color: #60a5fa;
+	--link-hover-color: #93c5fd;
+
+	--code-bg: #292929;
+	--code-color: #eeeeee;
+
+	--blockquote-bg: #242424;
+	--blockquote-border: #60a5fa;
+
+	--selection-bg: #1e40af;
+	--selection-color: #ffffff;
+
+	--shadow-color: rgb(0 0 0 / 35%);
+}

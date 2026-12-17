@@ -1,0 +1,37 @@
+<!-- Sidebar controls -->
+<aside id="sidebar" aria-label="Panel sterowania">
+
+	<!-- Theme button -->
+	<button id="theme-button" class="sidebar-button" type="button" aria-label="Wybierz motyw" aria-expanded="false"
+		aria-controls="theme-panel" title="Motyw">
+		<span aria-hidden="true">◐</span>
+	</button>
+
+	<!-- TOC button -->
+	<button id="toc-button" class="sidebar-button" type="button" aria-label="Spis treści" aria-expanded="false"
+		aria-controls="toc-panel" title="Spis treści">
+		<span aria-hidden="true">☷</span>
+	</button>
+
+</aside>
+
+<!-- Theme selection -->
+<section id="theme-panel" class="sidebar-panel" aria-label="Wybór motywu" hidden>
+
+	<h2>Motyw</h2>
+
+	<button type="button" data-theme="auto">Auto</button>
+	<button type="button" data-theme="dark">Dark</button>
+	<button type="button" data-theme="gray">Gray</button>
+	<button type="button" data-theme="white">White</button>
+
+</section>
+
+<!-- Table of contents -->
+<nav id="toc-panel" class="sidebar-panel" aria-label="Spis treści" hidden>
+
+	<h2>Spis treści</h2>
+
+	<ul id="toc-list"></ul>
+
+</nav>

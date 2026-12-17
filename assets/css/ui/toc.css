@@ -1,0 +1,50 @@
+#toc-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+#toc-list li {
+	margin: 6px 0;
+}
+
+#toc-list a {
+	display: block;
+
+	padding: 5px 8px;
+
+	color: var(--text-color);
+	text-decoration: none;
+
+	border-radius: 5px;
+}
+
+#toc-list a:hover {
+	background: var(--hover-color);
+}
+
+#toc-list a.active {
+	font-weight: bold;
+	background: var(--hover-color);
+}
+
+/* Indentation based on heading level */
+#toc-list li[data-level="2"] {
+	padding-left: 12px;
+}
+
+#toc-list li[data-level="3"] {
+	padding-left: 24px;
+}
+
+#toc-list li[data-level="4"] {
+	padding-left: 36px;
+}
+
+#toc-list li[data-level="5"] {
+	padding-left: 48px;
+}
+
+#toc-list li[data-level="6"] {
+	padding-left: 60px;
+}
